@@ -1,6 +1,6 @@
 import Link from "next/link";
 import Image from "next/image";
-import { Github, Linkedin, Code2, Rocket, Award } from "lucide-react";
+import { Github, Linkedin, Code2, Rocket, Award, Shield, BookOpen } from "lucide-react";
 import ProjectCard from "@/components/ProjectCard";
 import { featuredProjects } from "@/data/projects";
 
@@ -88,39 +88,59 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Metrics Section */}
+      {/* RPG Stats Section */}
       <section className="container mx-auto px-4 pt-8 pb-20 max-w-6xl">
-        <div className="grid grid-cols-2 md:grid-cols-4 gap-6 md:gap-8">
-          <div className="metric-card group relative text-center p-8 rounded-lg transition-all duration-300">
-            <div className="absolute inset-0 rounded-lg bg-gradient-to-br from-terminal-green/10 to-transparent opacity-50 group-hover:opacity-100 transition-all duration-300"></div>
-            <div className="relative">
-              <Code2 className="metric-icon w-10 h-10 mx-auto mb-4 transition-all" />
-              <div className="metric-number text-4xl md:text-5xl font-bold mb-3 group-hover:scale-110 transition-transform">3+</div>
-              <div className="text-sm text-white/70">Años de experiencia</div>
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 md:gap-8">
+          {/* Coding Power */}
+          <div className="stat-card p-6 transition-all duration-300">
+            <div className="flex items-center justify-between mb-3">
+              <span className="stat-label">⚔️ Coding Power</span>
+              <Code2 className="w-5 h-5 text-terminal-green" />
             </div>
+            <div className="stat-value mb-3">LVL 24</div>
+            <div className="progress-bar-bg">
+              <div className="progress-bar-fill" style={{width: '75%'}}></div>
+            </div>
+            <div className="text-xs text-white/50 mt-2 font-mono">6+ Technologies Mastered</div>
           </div>
-          <div className="metric-card group relative text-center p-8 rounded-lg transition-all duration-300">
-            <div className="absolute inset-0 rounded-lg bg-gradient-to-br from-terminal-green/10 to-transparent opacity-50 group-hover:opacity-100 transition-all duration-300"></div>
-            <div className="relative">
-              <Rocket className="metric-icon w-10 h-10 mx-auto mb-4 transition-all" />
-              <div className="metric-number text-4xl md:text-5xl font-bold mb-3 group-hover:scale-110 transition-transform">15+</div>
-              <div className="text-sm text-white/70">Proyectos completados</div>
+
+          {/* Project XP */}
+          <div className="stat-card p-6 transition-all duration-300">
+            <div className="flex items-center justify-between mb-3">
+              <span className="stat-label">🚀 Project XP</span>
+              <Rocket className="w-5 h-5 text-terminal-green" />
             </div>
+            <div className="stat-value mb-3">5,240</div>
+            <div className="progress-bar-bg">
+              <div className="progress-bar-fill" style={{width: '72%'}}></div>
+            </div>
+            <div className="text-xs text-white/50 mt-2 font-mono">5+ Active Quests</div>
           </div>
-          <div className="metric-card group relative text-center p-8 rounded-lg transition-all duration-300">
-            <div className="absolute inset-0 rounded-lg bg-gradient-to-br from-terminal-green/10 to-transparent opacity-50 group-hover:opacity-100 transition-all duration-300"></div>
-            <div className="relative">
-              <Award className="metric-icon w-10 h-10 mx-auto mb-4 transition-all" />
-              <div className="metric-number text-4xl md:text-5xl font-bold mb-3 group-hover:scale-110 transition-transform">10+</div>
-              <div className="text-sm text-white/70">Clientes satisfechos</div>
+
+          {/* Learning Rate */}
+          <div className="stat-card p-6 transition-all duration-300">
+            <div className="flex items-center justify-between mb-3">
+              <span className="stat-label">📚 Learning Rate</span>
+              <BookOpen className="w-5 h-5 text-terminal-green" />
             </div>
+            <div className="stat-value mb-3">24/7</div>
+            <div className="progress-bar-bg">
+              <div className="progress-bar-fill" style={{width: '95%'}}></div>
+            </div>
+            <div className="text-xs text-white/50 mt-2 font-mono">Always Grinding</div>
           </div>
-          <div className="metric-card group relative text-center p-8 rounded-lg transition-all duration-300">
-            <div className="absolute inset-0 rounded-lg bg-gradient-to-br from-terminal-green/10 to-transparent opacity-50 group-hover:opacity-100 transition-all duration-300"></div>
-            <div className="relative">
-              <div className="metric-number text-4xl md:text-5xl font-bold mb-3 group-hover:scale-110 transition-transform">100%</div>
-              <div className="text-sm text-white/70">Compromiso</div>
+
+          {/* Dedication */}
+          <div className="stat-card p-6 transition-all duration-300">
+            <div className="flex items-center justify-between mb-3">
+              <span className="stat-label">🛡️ Dedication</span>
+              <Shield className="w-5 h-5 text-terminal-green" />
             </div>
+            <div className="stat-value mb-3">MAX</div>
+            <div className="progress-bar-bg">
+              <div className="progress-bar-fill" style={{width: '100%'}}></div>
+            </div>
+            <div className="text-xs text-white/50 mt-2 font-mono">100% Commitment</div>
           </div>
         </div>
       </section>
