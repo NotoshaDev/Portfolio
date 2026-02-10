@@ -94,7 +94,7 @@ export default function Home() {
           {/* Coding Power */}
           <div className="stat-card p-6 transition-all duration-300">
             <div className="flex items-center justify-between mb-3">
-              <span className="stat-label">⚔️ Coding Power</span>
+              <span className="stat-label"> Coding Power</span>
               <Code2 className="w-5 h-5 text-terminal-green" />
             </div>
             <div className="stat-value mb-3">LVL 24</div>
@@ -107,7 +107,7 @@ export default function Home() {
           {/* Project XP */}
           <div className="stat-card p-6 transition-all duration-300">
             <div className="flex items-center justify-between mb-3">
-              <span className="stat-label">🚀 Project XP</span>
+              <span className="stat-label"> Project XP</span>
               <Rocket className="w-5 h-5 text-terminal-green" />
             </div>
             <div className="stat-value mb-3">5,240</div>
@@ -120,7 +120,7 @@ export default function Home() {
           {/* Learning Rate */}
           <div className="stat-card p-6 transition-all duration-300">
             <div className="flex items-center justify-between mb-3">
-              <span className="stat-label">📚 Learning Rate</span>
+              <span className="stat-label"> Learning Rate</span>
               <BookOpen className="w-5 h-5 text-terminal-green" />
             </div>
             <div className="stat-value mb-3">24/7</div>
@@ -133,7 +133,7 @@ export default function Home() {
           {/* Dedication */}
           <div className="stat-card p-6 transition-all duration-300">
             <div className="flex items-center justify-between mb-3">
-              <span className="stat-label">🛡️ Dedication</span>
+              <span className="stat-label"> Dedication</span>
               <Shield className="w-5 h-5 text-terminal-green" />
             </div>
             <div className="stat-value mb-3">MAX</div>
